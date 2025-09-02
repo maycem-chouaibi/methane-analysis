@@ -1,0 +1,10 @@
+[project]
+name = "methane-data-analysis"
+version = "0.1.0"
+description = "This project analyses data from the Kayros Kayrros Methane Watch: Independent monitoring of large methane emissions."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.2",
+    "scikit-learn>=1.7.1",
+]
